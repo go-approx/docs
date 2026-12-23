@@ -6,7 +6,7 @@
 <https://go-approx.github.io/docs/>.
 
 Hugo with the [Hextra](https://github.com/imfing/hextra) theme (the
-`tannevaled/hextra` fork, submodule `themes/hextra`, pinned at v0.16.0), built
+`tannevaled/hextra` fork, submodule `themes/hextra`, pinned at v0.26.0), built
 like the [go-numerics documentation](https://github.com/go-numerics/docs) with
 go-approx's branding. It documents
 [`go-approx/interp`](https://github.com/go-approx/interp) and
